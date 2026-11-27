@@ -16,5 +16,5 @@ export  function Card ({title,children,footer}:CardProps) {
     </div>
   )
 }
-
+  
 export default Card
